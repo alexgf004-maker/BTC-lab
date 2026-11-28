@@ -1,0 +1,26 @@
+serie lista: B corto alt/BTC
+serie lista: M B con filtro
+serie lista: D tendencia
+serie lista: G ráfaga
+serie lista: I prima Coinbase
+serie lista: J redondos
+serie lista: L doble techo
+
+=== CARTERA ACTUAL (A, E, B, D, G): 10.000 $ el 1-mar-2020 → 59,292 $ el 31-oct-2026 | anual 30.6 % | caída máxima 17.9 %
+   por año: 2020: 14,006 $ (+40 %) | 2021: 16,467 $ (+18 %) | 2022: 22,823 $ (+39 %) | 2023: 30,999 $ (+36 %) | 2024: 52,392 $ (+69 %) | 2025: 67,920 $ (+30 %) | 2026: 59,292 $ (-13 %)
+   por bloque (inicio → final): A carry: 2,065 → 2,606 $ | E carry inverso: 2,065 → 10,427 $ | B corto alt/BTC: 2,065 → 34,643 $ | D tendencia: 2,065 → 8,052 $ | G ráfaga: 1,739 → 3,563 $
+
+=== TODO JUNTO (A, E, B, D, G + I, J, L, M): 10.000 $ el 1-mar-2020 → 81,231 $ el 31-oct-2026 | anual 36.9 % | caída máxima 17.2 %
+   por año: 2020: 14,909 $ (+49 %) | 2021: 15,919 $ (+7 %) | 2022: 24,684 $ (+55 %) | 2023: 34,002 $ (+38 %) | 2024: 65,806 $ (+94 %) | 2025: 90,154 $ (+37 %) | 2026: 81,231 $ (-10 %)
+   por bloque (inicio → final): A carry: 1,407 → 1,776 $ | E carry inverso: 1,407 → 7,106 $ | B corto alt/BTC: 1,407 → 23,608 $ | D tendencia: 1,407 → 5,487 $ | G ráfaga: 1,185 → 2,428 $ | I prima Coinbase: 593 → 2,086 $ | J redondos: 593 → 674 $ | L doble techo: 593 → 2,223 $ | M B con filtro: 1,407 → 35,841 $
+
+Rentabilidad de cada bloque por separado (sobre su propio capital):
+   A carry           : ×1.26 | caída máxima 34 %
+   E carry inverso   : ×5.05 | caída máxima 3 %
+   B corto alt/BTC   : ×16.77 | caída máxima 33 %
+   D tendencia       : ×3.90 | caída máxima 13 %
+   G ráfaga          : ×2.05 | caída máxima 7 %
+   I prima Coinbase  : ×3.52 | caída máxima 49 %
+   J redondos        : ×1.14 | caída máxima 43 %
+   L doble techo     : ×3.75 | caída máxima 56 %
+   M B con filtro    : ×25.47 | caída máxima 33 %
