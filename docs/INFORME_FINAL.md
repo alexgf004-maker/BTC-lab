@@ -63,7 +63,7 @@ Cartera recalculada (1/4 por bloque, conjuntos de parámetros): **+29,7 % anual 
 10 000 $ en 2020 → 56 734 $ (simulación) / 23 387 $ (con descuento).
 
 ## 9. Segunda ampliación (Lecciones 27–31): agotar scalping, swing y hold
-Cinco lecciones nuevas, cada una con pre-registro commiteado antes de los resultados (173 pruebas más; ≈ 593 en total).
+Cinco lecciones nuevas, cada una con pre-registro commiteado antes de los resultados (178 pruebas más; ≈ 598 en total).
 | Lección | Qué se probó | Resultado |
 |---|---|---|
 | 27 Hold | Gestión por volatilidad, filtro de 200 días, índice top-10, DCA (BTC desde 2013) | El filtro de 200 días + exposición por volatilidad **reduce la caída a la mitad** (67–85 % → 25–49 %) con el mismo Sharpe, pero no mejora el Sharpe en todos los periodos. Índice de altcoins y DCA peores que BTC de golpe. |
@@ -83,6 +83,7 @@ Cinco lecciones nuevas, cada una con pre-registro commiteado antes de los result
 | 42 Ampliar lo que funciona | Motor A en 20 altcoins, su espejo bajista, filtro anticapitulación para B | Los tres rechazados: el motor A solo funciona en BTC/ETH/SOL; el corto espejo no tiene ventaja; el filtro de B mejora un periodo y empeora otro. |
 | 43 Pensar como gestor | Paridad de riesgo, volatilidad objetivo, momentum de estrategias; piramidación y filtro de euforia en D; D en altcoins | Cartera: nada supera a pesos iguales. **D mejora con piramidación + filtro de euforia** (Sharpe 1,04→1,19 y 0,49→0,60; caída 19,8→12,7 % y 27,5→24,5 %): activado en el bot. |
 | 44 Mejoras del bloque B | Filtro de cortos saturados, piramidación, stop a cero, salida por tiempo | Las cuatro rechazadas. La piramidación parecía mejorar, pero era un efecto de suponer añadidos al precio exacto; con ejecución realista empeora. |
+| 64 Ideas de un bot público + Polymarket clima | Corto tras pump con objetivo 0,5 % (la regla del bot); comprar el 'No' en mercados de temperatura | **Rechazadas.** El corto tras pump acierta 89–95 % y pierde (−0,17 % a −0,85 %); en Polymarket clima la ventaja aparente sale de tramos sin liquidez (≈ 100 $) y en los líquidos pierde (−9 %). |
 | 63 Pulir el doble techo (L) | 3 salidas alternativas y 9 variables de entrada; búsqueda en el top 30, validación en los puestos 31–100 | Salida actual (objetivo = altura) se mantiene. **Activado: solo en tendencia bajista** (cierre ≥ 2,9 % bajo la EMA200 de 4 h): mejora en los dos periodos también en monedas nuevas. El 'menos volumen en el 2.º techo' no se confirma. |
 | 62 Backtest conjunto A–M | 10.000 $ desde marzo de 2020 con todos los bloques en su versión actual | Cartera actual: 59.292 $ (30,6 % anual, caída 17,9 %); todo junto: 81.231 $ (36,9 %, caída 17,2 %); BTC: 90.799 $ con caída del 77 %. Optimista (mejoras elegidas con estos datos) y muy dependiente de B. |
 | 61 Stop de emergencia en I | −2 %, −3 % y −5 % desde la entrada | **Rechazados:** empeoran el Sharpe en los dos periodos. I tuvo caídas de hasta el 49 % sin stop: si pasara a la cartera, se controlaría con el tamaño. |

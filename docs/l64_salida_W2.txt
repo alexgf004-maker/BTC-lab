@@ -1,0 +1,15 @@
+W2 — Comprar el 'No' a 0,50–0,90 (+1 ¢), 24 h antes del fin
+  muestra 1 (donde se vio; solo referencia):
+    1.ª mitad: n 1239, precio medio 0.740, gana 75.0 %, media -0.54 % por operación, t (días) +0.02
+    2.ª mitad: n 1271, precio medio 0.708, gana 82.5 %, media +16.25 % por operación, t (días) +7.40
+    total    : n 2510, precio medio 0.724, gana 78.8 %, media +7.96 % por operación, t (días) +4.28
+    tramos con poco volumen : n 837, volumen mediano 92 $, media +26.31 %
+    volumen medio           : n 836, volumen mediano 4,577 $, media +5.76 %
+    tramos con más volumen  : n 837, volumen mediano 12,846 $, media -8.19 %
+  MUESTRA 2 (validación, disjunta):
+    1.ª mitad: n 1256, precio medio 0.738, gana 74.7 %, media -0.39 % por operación, t (días) -0.07
+    2.ª mitad: n 1257, precio medio 0.721, gana 81.7 %, media +12.31 % por operación, t (días) +4.34
+    total    : n 2513, precio medio 0.729, gana 78.2 %, media +5.96 % por operación, t (días) +2.73
+    tramos con poco volumen : n 838, volumen mediano 122 $, media +20.86 %
+    volumen medio           : n 837, volumen mediano 4,774 $, media +6.11 %
+    tramos con más volumen  : n 838, volumen mediano 12,833 $, media -9.09 %

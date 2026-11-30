@@ -56,3 +56,23 @@ Regla: comprar el "No" si su precio 24 h antes del fin está entre **0,50 y 0,90
 de eventos, disjunta** de la primera (eventos intercalados entre los ya usados, mismo periodo y mismo filtro de volumen), que no
 se ha mirado. Criterio: media > 0 en las dos mitades de esa muestra y t ≥ 2,5 (agrupado por día). Advertencias que se medirán:
 liquidez (volumen de cada tramo) y que el precio histórico del CLOB es el de la última operación, no necesariamente ejecutable.
+
+## 4. Resultado de W2 — `l64_salida_W2.txt`
+| Muestra | 1.ª mitad | 2.ª mitad | Total (t) |
+|---|---|---|---|
+| 1 (donde se vio; referencia) | −0,54 % (n 1239) | +16,25 % (n 1271) | +7,96 % (t 4,28) |
+| **2 (validación, disjunta)** | **−0,39 %** (n 1256) | **+12,31 %** (n 1257) | +5,96 % (t 2,73) |
+
+**Por volumen del tramo (muestra 2):** poco volumen (mediana 122 $): **+20,9 %** · volumen medio (4.774 $): +6,1 % · más volumen
+(12.833 $): **−9,1 %**. (Muestra 1: +26,3 %, +5,8 %, −8,2 %.)
+
+**W2 rechazada.** No gana en la primera mitad (−0,39 %), y la ventaja aparente sale entera de los tramos con muy poco volumen
+(≈ 100 $), donde el "precio" histórico es la última operación de alguien y no un precio al que se pueda comprar de verdad. En los
+tramos con volumen real, comprar el "No" **pierde** (−8 a −9 %). Es un espejismo de liquidez, no una ventaja.
+Lo que podría tener ventaja real en estos mercados es usar **pronósticos meteorológicos** mejores que el mercado (no probado: requiere
+historial de pronósticos).
+
+## 5. Conclusión de la lección
+Del bot y de sus capturas no sale ninguna pieza nueva: el corto tras pumps con objetivo pequeño pierde (aunque acierte el 89–95 %), y
+la ventaja de Polymarket clima desaparece al exigir liquidez real. Las dos confirman que un acierto alto o una ganancia en capturas no
+dicen nada sin el resultado medio y la liquidez.
