@@ -101,5 +101,26 @@ def run_W():
               f"media {100 * Y.r.mean():+.2f} % por operación, t (días) {t:+.2f}")
 
 
+def run_W2():
+    print("W2 — Comprar el 'No' a 0,50–0,90 (+1 ¢), 24 h antes del fin")
+    for lab, fn in (("muestra 1 (donde se vio; solo referencia)", "precios.jsonl"), ("MUESTRA 2 (validación, disjunta)", "precios2.jsonl")):
+        T = pd.DataFrame([json.loads(l) for l in (ROOT / "data" / "poly_clima" / fn).read_text().splitlines()]).dropna(subset=["p_no"])
+        T["end"] = pd.to_datetime(T.end, utc=True)
+        X = T[(T.p_no >= 0.50) & (T.p_no <= 0.90)].copy()
+        cost = X.p_no + 0.01
+        X["r"] = np.where(X.no_gana, (1 - cost) / cost, -1.0)
+        days = X.end.dt.floor("1D"); mid = days.sort_values().iloc[len(days) // 2]
+        print(f"  {lab}:")
+        for sub, Y in (("1.ª mitad", X[days < mid]), ("2.ª mitad", X[days >= mid]), ("total", X)):
+            d = Y.groupby(Y.end.dt.floor("1D")).r.mean()
+            t = d.mean() / d.std() * np.sqrt(len(d)) if len(d) > 2 else float("nan")
+            print(f"    {sub:9s}: n {len(Y):4d}, precio medio {Y.p_no.mean():.3f}, gana {100 * Y.no_gana.mean():.1f} %, "
+                  f"media {100 * Y.r.mean():+.2f} % por operación, t (días) {t:+.2f}")
+        q = X.vol.quantile([1 / 3, 2 / 3]).to_numpy()
+        for g, Y in (("tramos con poco volumen", X[X.vol <= q[0]]), ("volumen medio", X[(X.vol > q[0]) & (X.vol <= q[1])]),
+                     ("tramos con más volumen", X[X.vol > q[1]])):
+            print(f"    {g:24s}: n {len(Y)}, volumen mediano {Y.vol.median():,.0f} $, media {100 * Y.r.mean():+.2f} %")
+
+
 if __name__ == "__main__":
-    {"P": run_P, "W": run_W}[sys.argv[1]]()
+    {"P": run_P, "W": run_W, "W2": run_W2}[sys.argv[1]]()

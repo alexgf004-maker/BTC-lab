@@ -75,9 +75,11 @@ if __name__ == "__main__":
     print("eventos de temperatura:", len(ev), "| desde", min(e["end"] for e in ev if e["end"]), "hasta", max(e["end"] for e in ev if e["end"]), flush=True)
     ev = [e for e in ev if e["vol"] >= 1000]
     step = max(1, len(ev) // 700)
-    sample = ev[::step]
+    import os
+    segunda = os.environ.get("MUESTRA2") == "1"
+    sample = ev[step // 2::step] if segunda else ev[::step]                # muestra 2: eventos intercalados, disjunta de la 1
     print("muestra (volumen ≥ 1.000 $, repartida en el tiempo):", len(sample), "eventos", flush=True)
-    f = OUT / "precios.jsonl"
+    f = OUT / ("precios2.jsonl" if segunda else "precios.jsonl")
     done = {json.loads(l)["tok"] for l in f.read_text().splitlines()} if f.exists() else set()
     with open(f, "a") as fh:
         for n, e in enumerate(sample):
