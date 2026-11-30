@@ -506,10 +506,14 @@ def test_bloque_l_doble_techo(tmp_path):
         def price(self, sym): return float(d4.close.iloc[-1])
         def funding(self, sym, since, until=None): return pd.Series(dtype=float, index=pd.DatetimeIndex([], tz="UTC"))
     st = State(str(tmp_path / "s.json")); j = Journal(tmp_path / "d.csv", "paper")
-    L = DobleTecho({"capital": 1000.0}, st, M(), j, lambda now: ["ETHUSDT"])
+    L = DobleTecho({"capital": 1000.0, "filtro_tendencia": None}, st, M(), j, lambda now: ["ETHUSDT"])
     L.run(now)
     pos = L.sl["positions"]["ETHUSDT"]
     assert pos["qty"] < 0 and pos["stop"] > 109 and pos["objetivo"] < pos["entry"] < 100
+    st2 = State(str(tmp_path / "s2.json"))                          # con el filtro de la L63: cerca de la EMA200 → no entra
+    L2 = DobleTecho({"capital": 1000.0, "filtro_tendencia": -0.029}, st2, M(), j, lambda now: ["ETHUSDT"])
+    L2.run(now)
+    assert "ETHUSDT" not in L2.sl["positions"] and "omitida_tendencia" in open(tmp_path / "d.csv").read()
 
 
 def test_b_aprieta_el_stop_tras_2R():

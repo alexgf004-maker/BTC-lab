@@ -1,0 +1,5 @@
+Parte 1 — salidas (top 30)
+  X0 objetivo h (actual)                       | desarrollo: n  250, +0.152R (+2.20 %), acierto 60 % | examen: n  399, +0.088R (+1.38 %), acierto 60 %
+  X1 objetivo 2h                               | desarrollo: n  248, +0.150R (+1.80 %), acierto 53 % | examen: n  394, +0.091R (+1.11 %), acierto 56 %
+  X2 stop dinámico 3 ATR                       | desarrollo: n  257, +0.072R (+0.62 %), acierto 46 % | examen: n  410, -0.006R (+0.47 %), acierto 40 %
+  X3 objetivo h + stop a la entrada tras 0,5h  | desarrollo: n  251, +0.132R (+2.00 %), acierto 52 % | examen: n  402, +0.061R (+1.08 %), acierto 46 %

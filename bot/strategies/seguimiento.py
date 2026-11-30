@@ -323,6 +323,14 @@ class DobleTecho(_Seguimiento):
             if not sig:
                 continue
             stop, tgt, hgt = sig
+            ftend = self.cfg.get("filtro_tendencia", -0.029)                # Lección 63: solo en tendencia bajista
+            if ftend is not None:
+                ema = float(d4["close"].ewm(span=200, adjust=False).mean().iloc[-1])
+                dist = float(d4["close"].iloc[-1]) / ema - 1
+                if dist > ftend:
+                    self.j.log(self.NAME, "omitida_tendencia", sym, "SELL", 0, float(d4["close"].iloc[-1]),
+                               f"cierre {100 * dist:+.1f} % frente a la EMA200 de 4 h (no está en tendencia bajista)", ts=str(now))
+                    continue
             px = self.m.price(sym)
             if not (px > 0) or px >= stop:
                 continue

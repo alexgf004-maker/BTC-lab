@@ -1,0 +1,11 @@
+Parte 2 — terciles en el top 30 con X0 objetivo h (actual) (649 operaciones, media +0.113R)
+
+  altura de la figura (ATR)            | bajo: n 217, acierto  59 %, +0.070R | medio: n 216, acierto  62 %, +0.153R | alto: n 216, acierto  59 %, +0.114R | cortes 3.333 / 4.546
+  velas entre techos                   | bajo: n 226, acierto  59 %, +0.073R | medio: n 207, acierto  56 %, +0.063R | alto: n 216, acierto  65 %, +0.201R | cortes 14 / 25
+  diferencia entre techos / altura     | bajo: n 217, acierto  63 %, +0.146R | medio: n 216, acierto  59 %, +0.100R | alto: n 216, acierto  58 %, +0.092R | cortes 0.05507 / 0.1053
+  cierre vs EMA200 (4 h)               | bajo: n 217, acierto  66 %, +0.186R | medio: n 216, acierto  58 %, +0.090R | alto: n 216, acierto  55 %, +0.061R | cortes -0.1101 / -0.02906
+  volatilidad (ATR / precio)           | bajo: n 217, acierto  60 %, +0.127R | medio: n 216, acierto  62 %, +0.160R | alto: n 216, acierto  57 %, +0.050R | cortes 0.02545 / 0.03931
+  BTC 7 días                           | bajo: n 217, acierto  58 %, +0.058R | medio: n 217, acierto  63 %, +0.162R | alto: n 215, acierto  59 %, +0.118R | cortes -0.01787 / 0.02252
+  funding 3 días                       | bajo: n 216, acierto  57 %, +0.077R | medio: n 216, acierto  59 %, +0.089R | alto: n 216, acierto  63 %, +0.167R | cortes 2.7e-05 / 9.989e-05
+  volumen 2.º techo / 1.er techo       | bajo: n 217, acierto  64 %, +0.175R | medio: n 216, acierto  55 %, +0.015R | alto: n 216, acierto  61 %, +0.147R | cortes 0.6387 / 1.179
+  profundidad bajo el valle (ATR)      | bajo: n 217, acierto  63 %, +0.142R | medio: n 216, acierto  53 %, +0.022R | alto: n 216, acierto  64 %, +0.173R | cortes 0.2131 / 0.5206

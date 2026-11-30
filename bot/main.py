@@ -46,7 +46,7 @@ J_DEFAULT = {"activo": True, "seguimiento": True, "fraccion": 0.10, "slot": 0.10
 K_DEFAULT = {"activo": True, "seguimiento": True, "fraccion": 0.10, "slot": 0.25, "max_pos": 4, "entrada": 0.005, "salida": 0.001,
              "max_horas": 24}
 L_DEFAULT = {"activo": True, "seguimiento": True, "fraccion": 0.10, "slot": 0.10, "max_pos": 10, "K": 100, "riesgo": 0.01,
-             "max_nocional": 0.30}
+             "max_nocional": 0.30, "filtro_tendencia": -0.029}
 M_DEFAULT = {"activo": True, "seguimiento": True, "filtro_funding": 0.0000243}    # copia de B con el filtro de la L58
 EXTRA = {"M_B_filtrado": M_DEFAULT, "G_rafaga": G_DEFAULT, "H_prima": H_DEFAULT, "I_coinbase": I_DEFAULT, "J_redondos": J_DEFAULT, "K_tokenizadas": K_DEFAULT,
          "L_doble_techo": L_DEFAULT}

@@ -275,6 +275,8 @@ def event_text(r):
         return f"📉 {_base(r.get('symbol', ''))}: compra omitida por una figura bajista reciente ({r.get('detalle', '')})"
     if e == "omitida_funding":
         return f"🧊 {_base(r.get('symbol', ''))}: corto omitido por funding bajo ({r.get('detalle', '')})"
+    if e == "omitida_tendencia":
+        return f"📈 {_base(r.get('symbol', ''))}: doble techo omitido, no está en tendencia bajista ({r.get('detalle', '')})"
     if e == "omitida_minimo":
         return f"ℹ️ {_base(r.get('symbol', ''))}: señal omitida (por debajo del mínimo de Binance)"
     try:

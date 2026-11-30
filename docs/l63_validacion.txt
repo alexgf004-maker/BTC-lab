@@ -1,0 +1,3 @@
+Parte 2 — validación en los puestos 31–100: quitar el tercil alto de 'cierre vs EMA200 (4 h)' (corte fijo -0.02906)
+  sin filtro | desarrollo: n  498, +0.071R (+1.27 %), acierto 58 % | examen: n 1079, +0.036R (+1.04 %), acierto 57 %
+  con filtro | desarrollo: n  373, +0.076R (+2.16 %), acierto 58 % | examen: n  786, +0.048R (+1.58 %), acierto 58 %
