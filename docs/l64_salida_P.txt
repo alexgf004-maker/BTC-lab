@@ -1,0 +1,4 @@
+P — Corto tras un pump (subida 24 h ≥ 15 % y RSI ≥ 70), monedas con ≥ 1 M$ diarios
+  P1 objetivo 0.5 % / stop 5 % | 2020–22: n 4063, acierto 85 %, gana +0.36 %, pierde -5.03 %, media -0.427 %, t -10.73 | 2023–26: n 14399, acierto 77 %, gana +0.36 %, pierde -4.96 %, media -0.852 %, t -27.70
+  P2 objetivo 0.5 % / stop 10 % | 2020–22: n 4063, acierto 95 %, gana +0.36 %, pierde -9.49 %, media -0.170 %, t -3.67 | 2023–26: n 14399, acierto 89 %, gana +0.36 %, pierde -8.98 %, media -0.628 %, t -17.75
+  P3 objetivo 2.0 % / stop 5 % | 2020–22: n 4063, acierto 74 %, gana +1.86 %, pierde -5.15 %, media +0.048 %, t +0.68 | 2023–26: n 14399, acierto 67 %, gana +1.85 %, pierde -5.15 %, media -0.426 %, t -7.75

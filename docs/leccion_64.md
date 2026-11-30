@@ -20,3 +20,16 @@ si el "No" gana, −1 si pierde. Calibración descriptiva por tramos de precio (
 División temporal: primera y segunda mitad de las fechas de la muestra. Criterio: media > 0 en las dos mitades y t ≥ 2,5 (agrupado
 por día). Contexto: la L36 vio que en los mercados grandes de Polymarket los favoritos están **caros** (−3,9 % por operación).
 Pruebas nuevas: 3 + 1.
+
+## 2. Resultados
+### P — Corto tras un pump con objetivo pequeño — `l64_salida_P.txt`
+| Variante | 2020–22: acierto / gana / pierde / media | 2023–26: acierto / gana / pierde / media | t (2023–26) |
+|---|---|---|---|
+| P1 objetivo 0,5 %, stop 5 % | 85 % / +0,36 % / −5,03 % / **−0,43 %** | 77 % / +0,36 % / −4,96 % / **−0,85 %** | −27,7 |
+| P2 objetivo 0,5 %, stop 10 % | **95 %** / +0,36 % / −9,49 % / **−0,17 %** | **89 %** / +0,36 % / −8,98 % / **−0,63 %** | −17,8 |
+| P3 objetivo 2 %, stop 5 % | 74 % / +1,86 % / −5,15 % / +0,05 % | 67 % / +1,85 % / −5,15 % / **−0,43 %** | −7,8 |
+(18.462 operaciones; monedas con ≥ 1 M$ de volumen diario.)
+
+**Rechazadas las tres.** P2 reproduce el acierto de las capturas del bot (89–95 %) y **pierde** en los dos periodos: cada acierto
+deja +0,36 % y cada fallo −9 %. Sin stop (la configuración del bot), las pérdidas serían todavía mayores. Confirma la L48 (U): tras un
+pump, el precio suele seguir subiendo lo bastante como para que el corto pierda en promedio.
