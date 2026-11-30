@@ -33,3 +33,26 @@ Pruebas nuevas: 3 + 1.
 **Rechazadas las tres.** P2 reproduce el acierto de las capturas del bot (89–95 %) y **pierde** en los dos periodos: cada acierto
 deja +0,36 % y cada fallo −9 %. Sin stop (la configuración del bot), las pérdidas serían todavía mayores. Confirma la L48 (U): tras un
 pump, el precio suele seguir subiendo lo bastante como para que el corto pierda en promedio.
+
+### W — Comprar el "No" en los mercados de temperatura de Polymarket — `l64_salida_W.txt`
+Muestra: 707 eventos (7.616 tramos con precio 24 h antes del fin), 2025-10 → 2026-11, repartidos en el tiempo, volumen ≥ 1.000 $.
+| Precio del "No" a T−24 h | n | Precio medio | Gana | Diferencia |
+|---|---|---|---|---|
+| 0,50–0,70 | 1042 | 0,620 | 70,3 % | **+8,3 puntos** |
+| 0,70–0,80 | 763 | 0,749 | 81,1 % | **+6,2 puntos** |
+| 0,80–0,90 | 680 | 0,847 | 88,5 % | +3,8 puntos |
+| 0,90–0,95 | 572 | 0,926 | 93,7 % | +1,1 puntos |
+| 0,95–0,98 | 758 | 0,965 | 97,1 % | +0,6 puntos |
+| 0,98–1,00 | 3635 | 0,995 | 99,8 % | +0,3 puntos |
+
+**Regla pre-registrada (No a 0,90–0,98): rechazada.** Gana el 95,8 % de las veces pero queda en −0,20 % por operación (1.ª mitad
++0,31 %, 2.ª mitad −0,71 %; t +0,68).
+
+**Observación posterior (no es un hallazgo todavía):** el "No" está claramente barato entre 0,50 y 0,90; es decir, el "Sí" de una
+temperatura concreta se paga de más (sesgo hacia lo improbable, el contrario de lo que la L36 vio en los mercados grandes).
+
+## 3. Pre-registro adicional W2 (escrito antes de descargar la muestra de validación)
+Regla: comprar el "No" si su precio 24 h antes del fin está entre **0,50 y 0,90**; coste +1 ¢. Se valida en una **segunda muestra
+de eventos, disjunta** de la primera (eventos intercalados entre los ya usados, mismo periodo y mismo filtro de volumen), que no
+se ha mirado. Criterio: media > 0 en las dos mitades de esa muestra y t ≥ 2,5 (agrupado por día). Advertencias que se medirán:
+liquidez (volumen de cada tramo) y que el precio histórico del CLOB es el de la última operación, no necesariamente ejecutable.

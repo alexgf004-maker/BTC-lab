@@ -1,0 +1,11 @@
+W — Polymarket, mercados de temperatura: 7616 tramos con precio a T−24 h, 707 eventos, 2025-10-07 → 2026-11-29
+  Calibración del 'No' (precio a T−24 h → % que gana):
+    precio 0.50–0.70: n  1042, precio medio 0.620, gana 0.703 (+8.3 puntos)
+    precio 0.70–0.80: n   763, precio medio 0.749, gana 0.811 (+6.2 puntos)
+    precio 0.80–0.90: n   680, precio medio 0.847, gana 0.885 (+3.8 puntos)
+    precio 0.90–0.95: n   572, precio medio 0.926, gana 0.937 (+1.1 puntos)
+    precio 0.95–0.98: n   758, precio medio 0.965, gana 0.971 (+0.6 puntos)
+    precio 0.98–1.00: n  3635, precio medio 0.995, gana 0.998 (+0.3 puntos)
+  Comprar el 'No' a 0,90–0,98 (+1 ¢) — 1.ª mitad: n 689, gana 96.4 %, media +0.31 % por operación, t (días) +1.24
+  Comprar el 'No' a 0,90–0,98 (+1 ¢) — 2.ª mitad: n 689, gana 95.2 %, media -0.71 % por operación, t (días) -0.44
+  Comprar el 'No' a 0,90–0,98 (+1 ¢) — total: n 1378, gana 95.8 %, media -0.20 % por operación, t (días) +0.68
