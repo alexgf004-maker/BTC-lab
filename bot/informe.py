@@ -38,7 +38,7 @@ def informe(cfg) -> str:
     eq = sum(v.get("balance", 0) for k, v in sl.items() if k not in seg)
     out = [f"INFORME BTC-lab · modo {cfg.get('modo')} · desde {rows[0][0][:10] if rows else '?'} hasta {rows[-1][0][:16] if rows else '?'} UTC",
            f"Cartera: {cap0:,.2f} $ → {eq:,.2f} $ ({100 * (eq / cap0 - 1):+.2f} %) · caída desde el máximo {100 * float(st.get('drawdown', 0) or 0):.2f} %",
-           "", f"{'Bloque':18s} {'inicio':>9s} {'ahora':>9s} {'%':>7s} {'abiertas':>8s} {'cerradas':>8s} {'acierto':>7s} "
+           "", f"{'Bloque':26s} {'inicio':>9s} {'ahora':>9s} {'%':>7s} {'abiertas':>8s} {'cerradas':>8s} {'acierto':>7s} "
                f"{'gana med.':>9s} {'pierde med.':>11s} {'mejor':>8s} {'peor':>8s}"]
     for name, v in sl.items():
         c0 = capital_bloque(cfg, name) or v.get("balance", 0)
@@ -46,7 +46,7 @@ def informe(cfg) -> str:
         pn = [float(t.get("pnl", t.get("pnl_patas", 0)) or 0) for t in tr]
         w = [p for p in pn if p > 0]; l = [p for p in pn if p <= 0]
         tag = " (prueba)" if name in seg else ""
-        out.append(f"{(NOMBRES.get(name, name) + tag)[:18]:18s} {c0:9,.0f} {v.get('balance', 0):9,.2f} {100 * (v.get('balance', 0) / c0 - 1) if c0 else 0:+6.2f}% "
+        out.append(f"{(NOMBRES.get(name, name) + tag)[:26]:26s} {c0:9,.0f} {v.get('balance', 0):9,.2f} {100 * (v.get('balance', 0) / c0 - 1) if c0 else 0:+6.2f}% "
                    f"{len(v.get('positions', {})):8d} {len(pn):8d} {100 * len(w) / len(pn) if pn else 0:6.0f}% "
                    f"{(sum(w) / len(w)) if w else 0:9.2f} {(sum(l) / len(l)) if l else 0:11.2f} {max(pn) if pn else 0:8.2f} {min(pn) if pn else 0:8.2f}")
     ev = Counter((r[2], r[3]) for r in rows if len(r) > 3)
