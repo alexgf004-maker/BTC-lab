@@ -551,3 +551,18 @@ def test_copia_m_de_b_va_aparte(tmp_path):
     assert b.name == "B_corto_alt_btc" and m.name == "M_B_filtrado" and set(st.d["sleeves"]) == {"B_corto_alt_btc", "M_B_filtrado"}
     msg = formatear("paper", "M_B_filtrado", "entrada", "ENAUSDT", "SELL", -100, 0.09, "ratio=1.5e-06 R=1.2e-07 BTC +0.0002 @ 58000")
     assert "EN PRUEBA" in msg and "CORTO en ENA" in msg and "LARGO en BTC" in msg
+
+
+def test_informe_de_texto(tmp_path):
+    import json as _j
+    from bot.informe import informe
+    st = {"capital_inicial": 12000.0, "drawdown": 0.011, "seguimiento": ["J_redondos"],
+          "sleeves": {"B_corto_alt_btc": {"balance": 2216.58, "positions": {"X": {}}, "closed": 2,
+                                          "trades": [{"pnl_patas": -5.47}, {"pnl_patas": 12.0}]},
+                      "J_redondos": {"balance": 1008.12, "positions": {}, "closed": 1, "trades": [{"pnl": 8.12}]}}}
+    (tmp_path / "e.json").write_text(_j.dumps(st))
+    (tmp_path / "d.csv").write_text("2026-11-18T06:43:00+00:00,paper,G_rafaga,omitida_euforia,BTCUSDT,BUY,0,1,x\n")
+    cfg = {"modo": "paper", "capital": 10000, "estado": str(tmp_path / "e.json"), "diario": str(tmp_path / "d.csv"),
+           "bloques": {"B_corto_alt_btc": {"fraccion": 0.2375}}}
+    txt = informe(cfg)
+    assert "B corto alt/BTC" in txt and "50%" in txt and "J redondos (prueba)" in txt and "omitida_euforia: 1" in txt
